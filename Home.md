@@ -56,7 +56,7 @@
 <h2 data-start="1550" data-end="1572">4. Technology Stack</h2>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
 Layer | Technology
-|
+-- | --
 Data Source | Chess.com Public API
 Data Extraction | Python
 Transformation | Python, Power Query (M)
@@ -102,32 +102,23 @@ Version Control | GitHub
 <p data-start="4957" data-end="4979">Dashboard storytelling</p>
 </li>
 <li data-start="4980" data-end="5018">
-<p data-start="4982" data-end="5018">Automation-first engineering mindset</p>
-</li>
-</ul>
-<hr data-start="5020" data-end="5023">
-<hr data-start="5319" data-end="5322">
-<h2 data-start="5324" data-end="5350">15. Future Enhancements</h2>
-<ul data-start="5352" data-end="5509">
-<li data-start="5352" data-end="5383">
-<p data-start="5354" data-end="5383">PostgreSQL / BigQuery backend</p>
-</li>
-<li data-start="5384" data-end="5410">
-<p data-start="5386" data-end="5410">Multi-player comparisons</p>
-</li>
-<li data-start="5411" data-end="5442">
-<p data-start="5413" data-end="5442">Chess engine accuracy metrics</p>
-</li>
-<li data-start="5443" data-end="5475">
-<p data-start="5445" data-end="5475">Public dashboard via Streamlit</p>
-</li>
-<li data-start="5476" data-end="5509">
-<p data-start="5478" data-end="5509">Player recommendation analytics</p>
-</li>
-</ul>
-<hr data-start="5511" data-end="5514">
-<h3 data-start="5516" data-end="5529">📌 Author</h3>
-<p data-start="5530" data-end="5584"><strong data-start="5530" data-end="5545">Kondu Vinay</strong><br data-start="5545" data-end="5548">
-Data Analytics &amp; Engineering Project</p><!--EndFragment-->
+<p data-start="4982" data-end="5018">Automation-first engineering mindset</p></li></ul><!--EndFragment-->
+
+14. Future Enhancements
+
+PostgreSQL / BigQuery backend
+
+Multi-player comparisons
+
+Chess engine accuracy metrics
+
+Public dashboard via Streamlit
+
+Player recommendation analytics
+
+📌 Author
+
+Kondu Vinay
+Data Analytics & Engineering Project
 </body>
 </html>
