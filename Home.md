@@ -106,9 +106,6 @@ Version Control | GitHub
 </li>
 </ul>
 <hr data-start="5020" data-end="5023">
-<h2 data-start="5025" data-end="5061">14. Interview Summary (One-Liner)</h2>
-<blockquote data-start="5063" data-end="5317">
-<p data-start="5065" data-end="5317">Built a fully automated chess analytics platform that ingests data daily from the Chess.com API using Python, processes it for Power BI, and delivers dynamic dashboards with rolling win rates, streaks, and opponent insights—without manual intervention.</p>
 </blockquote>
 <hr data-start="5319" data-end="5322">
 <h2 data-start="5324" data-end="5350">15. Future Enhancements</h2>
