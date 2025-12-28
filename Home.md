@@ -56,7 +56,7 @@
 <h2 data-start="1550" data-end="1572">4. Technology Stack</h2>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
 Layer | Technology
--- | --
+|
 Data Source | Chess.com Public API
 Data Extraction | Python
 Transformation | Python, Power Query (M)
@@ -106,7 +106,6 @@ Version Control | GitHub
 </li>
 </ul>
 <hr data-start="5020" data-end="5023">
-</blockquote>
 <hr data-start="5319" data-end="5322">
 <h2 data-start="5324" data-end="5350">15. Future Enhancements</h2>
 <ul data-start="5352" data-end="5509">
